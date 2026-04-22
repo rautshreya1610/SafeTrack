@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "740396654288",
+    "project_id": "safetrack-5a88e",
+    "storage_bucket": "safetrack-5a88e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:740396654288:android:e875a4e9f63139c56308d5",
+        "android_client_info": {
+          "package_name": "com.example.safetrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAY6d_kMIK375NIOhKIlT-cZZE3nUmSRS4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
