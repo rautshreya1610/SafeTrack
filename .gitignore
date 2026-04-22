@@ -43,3 +43,7 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Security: Hide Firebase keys from GitHub
+lib/firebase_options.dart
+
